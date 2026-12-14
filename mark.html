@@ -1,0 +1,52 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Grade Calculator</title>
+<style>
+body {
+    text-align: center;
+    background-color: lightblue;
+    font-family: Arial;
+}
+button {
+    background-color: green;
+    color: white;
+    padding: 8px;
+}
+</style>
+</head>
+<body>
+
+<h2>Grade Calculator</h2>
+
+<input type="number" id="marks" placeholder="Enter marks">
+<button onclick="grade()">Check Grade</button>
+
+<h3 id="result"></h3>
+
+<script>
+function grade() {
+    let m = Number(document.getElementById("marks").value);
+    let g;
+
+    if(m > 90)
+        g = "A+";
+    else if(m > 85)
+        g = "A";
+    else if(m > 80)
+        g = "B+";
+    else if(m > 75)
+        g = "B";
+    else if(m > 50)
+        g = "C";
+    else
+        g = "Fail";
+
+    document.getElementById("result").innerHTML = g;
+}
+</script>
+
+</body>
+</html>
