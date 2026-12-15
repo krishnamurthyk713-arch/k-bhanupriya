@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <style>
+        button{
+            background-color:blanchedalmond    
+            }
+    </style>
+</head>
+<body>
+    <form>
+        <h1>Login Page</h1>
+        <label>Username:</label>
+        <input type="text" name="u1" id="v1"><br><br>
+        <label>Password:</label>
+        <input type="password" name="u2" id="v2"><br><br>
+        <button type="button" onclick="login()">Login</button>
+        <p id="result"></p>
+        <script>
+            function login(){
+                let u1 = document.getElementById('v1').value;
+                let u2 = document.getElementById('v2').value;
+                if(u1=="bhanu"&& u2=="123"){
+                  document.getElementById('result').innerHTML=alert("Login Success");
+                  document.getElementById('result').style.color="blue";            
+                }else{
+                  document.getElementById('result').innerHTML="Login Failed";
+                  document.getElementById('result').style.color="red";
+                }
+            }
+        </script>
+    </form>
+    </body>
+</html>
